@@ -7,3 +7,4 @@ Improved styling
 Initial tabs setup
 Add tab content editing
 Persist tabs using localStorage
+Add code generator for tabs
