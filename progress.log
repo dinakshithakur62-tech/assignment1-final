@@ -6,3 +6,4 @@ Theme work
 Improved styling
 Initial tabs setup
 Add tab content editing
+Persist tabs using localStorage
